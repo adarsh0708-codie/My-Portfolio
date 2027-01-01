@@ -1,0 +1,553 @@
+
+/* =====================================
+   GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0b0010;
+    color: #ffffff;
+    line-height: 1.7;
+    overflow-x: hidden;
+
+    background-image:
+        radial-gradient(ellipse at 25% 0%, #350044 0%, transparent 35%),
+        radial-gradient(ellipse at 85% 5%, #280025 0%, transparent 30%);
+}
+
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+header {
+    width: 100%;
+    padding: 20px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(11, 0, 16, 0.9);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(180, 50, 255, 0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #d52cff;
+    font-size: 25px;
+    text-shadow: 0 0 15px #bd20ff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #e5dce9;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d52cff;
+    text-shadow: 0 0 10px #d52cff;
+}
+
+
+/* =====================================
+   HOME / HERO SECTION
+===================================== */
+
+#hero {
+    min-height: 600px;
+    padding: 100px 13%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+#hero > div:first-child {
+    max-width: 550px;
+}
+
+#hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: #f8edff;
+    margin-bottom: 10px;
+}
+
+#hero h2 {
+    font-size: 27px;
+    color: #c02cff;
+    margin-bottom: 15px;
+}
+
+#hero p {
+    color: #b9aabb;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   RESUME BUTTON
+===================================== */
+
+#hero > div:first-child > a {
+    display: inline-block;
+    padding: 11px 25px;
+
+    background: linear-gradient(90deg, #a500ff, #ff397f);
+
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 14px;
+
+    box-shadow: 0 0 20px #a500ff;
+
+    transition: 0.3s;
+}
+
+#hero > div:first-child > a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px #ff397f;
+}
+
+
+/* =====================================
+   SOCIAL MEDIA ICONS
+===================================== */
+
+/* Keep icons below the resume button */
+
+#hero > div:first-child p:last-child {
+    margin-top: 28px;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+/* Individual icon links */
+
+#hero > div:first-child p:last-child a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(190, 60, 255, 0.3);
+
+    border-radius: 50%;
+
+    transition: 0.3s;
+}
+
+/* Icon size */
+
+#hero > div:first-child p:last-child img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Hover effect */
+
+#hero > div:first-child p:last-child a:hover {
+    transform: translateY(-4px);
+
+    background: rgba(160, 0, 255, 0.2);
+
+    box-shadow: 0 0 15px #b000ff;
+}
+
+
+/* =====================================
+   PROFILE IMAGE
+===================================== */
+
+#hero > div:last-child img {
+    width: 300px;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid rgba(198, 48, 255, 0.5);
+
+    box-shadow:
+        0 0 25px #b000ff,
+        0 0 55px rgba(255, 30, 130, 0.4);
+}
+
+
+/* =====================================
+   GENERAL SECTION STYLING
+===================================== */
+
+main > section:not(#hero) {
+    padding: 85px 13%;
+
+    border-top: 1px solid rgba(180, 50, 255, 0.15);
+}
+
+main > section:not(#hero) > h1 {
+    font-size: 36px;
+
+    color: #d52cff;
+
+    margin-bottom: 30px;
+
+    text-shadow: 0 0 15px rgba(213, 44, 255, 0.3);
+}
+
+main > section:not(#hero) > p {
+    color: #c5b7cb;
+    max-width: 850px;
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+#about {
+    background: rgba(50, 0, 65, 0.12);
+}
+
+#about p {
+    font-size: 17px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   EDUCATION SECTION
+===================================== */
+
+#education article {
+    background: linear-gradient(
+        135deg,
+        rgba(75, 10, 95, 0.25),
+        rgba(20, 0, 30, 0.7)
+    );
+
+    border: 1px solid rgba(191, 55, 255, 0.3);
+
+    border-left: 4px solid #c02cff;
+
+    padding: 25px;
+
+    margin-bottom: 22px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+#education article:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 20px rgba(192, 44, 255, 0.2);
+}
+
+#education h3 {
+    color: #f0b0ff;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+#education p {
+    color: #c5b7cb;
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   EXPERIENCE SECTION
+===================================== */
+
+#experience article {
+    background: linear-gradient(
+        135deg,
+        rgba(75, 10, 95, 0.25),
+        rgba(20, 0, 30, 0.7)
+    );
+
+    border: 1px solid rgba(191, 55, 255, 0.3);
+
+    border-left: 4px solid #c02cff;
+
+    padding: 25px;
+
+    margin-bottom: 22px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+#experience article:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 20px rgba(192, 44, 255, 0.2);
+}
+
+#experience h3 {
+    color: #f0b0ff;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+#experience p {
+    color: #c5b7cb;
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   PROJECTS SECTION
+===================================== */
+
+#projects article {
+    background: rgba(60, 0, 75, 0.2);
+
+    border: 1px solid rgba(191, 55, 255, 0.3);
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+
+    transition: 0.3s;
+}
+
+#projects article:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 0 25px rgba(190, 40, 255, 0.25);
+}
+
+#projects article img {
+    width: 100%;
+    max-width: 400px;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+}
+
+#projects article h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+#projects article h3 a {
+    color: #e4a0ff;
+    text-decoration: none;
+}
+
+#projects article h3 a:hover {
+    color: #ff4caa;
+}
+
+#projects article p {
+    color: #c5b7cb;
+    margin-bottom: 12px;
+}
+
+#projects article > a {
+    display: inline-block;
+
+    color: #e5a1ff;
+
+    text-decoration: none;
+
+    margin-top: 10px;
+}
+
+#projects article > a:hover {
+    color: #ff4caa;
+}
+
+
+/* =====================================
+   SKILLS SECTION
+===================================== */
+
+#skills h3 {
+    color: #e5a1ff;
+
+    font-size: 20px;
+
+    margin: 25px 0 12px;
+}
+
+#skills ul {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    list-style: none;
+}
+
+#skills ul li {
+    padding: 10px 20px;
+
+    background: rgba(145, 30, 190, 0.2);
+
+    border: 1px solid rgba(200, 70, 255, 0.4);
+
+    border-radius: 25px;
+
+    color: #eee0f5;
+
+    transition: 0.3s;
+}
+
+#skills ul li:hover {
+    background: #9d20cc;
+
+    box-shadow: 0 0 15px #a500ff;
+
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+#contact {
+    text-align: center;
+
+    background: rgba(50, 0, 65, 0.15);
+}
+
+#contact p {
+    margin: 15px auto;
+}
+
+#contact a {
+    color: #d52cff;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #ff4caa;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    background: #08000c;
+
+    border-top: 1px solid rgba(180, 50, 255, 0.2);
+
+    color: #a99bac;
+}
+
+footer a {
+    color: #d52cff;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    #hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 65px 7%;
+        gap: 40px;
+    }
+
+    #hero h1 {
+        font-size: 38px;
+    }
+
+    #hero h2 {
+        font-size: 22px;
+    }
+
+    #hero > div:last-child img {
+        width: 230px;
+        height: 230px;
+    }
+
+    #hero > div:first-child p:last-child {
+        justify-content: center;
+        margin-top: 28px;
+    }
+
+    main > section:not(#hero) {
+        padding: 60px 7%;
+    }
+
+    main > section:not(#hero) > h1 {
+        font-size: 30px;
+    }
+
+    #skills ul {
+        gap: 10px;
+    }
+
+}
+
+
+
